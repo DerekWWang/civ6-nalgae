@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<m_Points>
+  <Element>
+    <m_CookParams>
+      <m_Values>
+        <Element class="AssetObjects..BLPEntryValue">
+          <m_ParamName text="Asset" />
+          <m_EntryName text="DIS_WINGS_NEST_WINDOWS" />
+          <m_XLPClass text="TileBase" />
+          <m_XLPPath text="WingsNest.xlp" />
+          <m_BLPPackage text="landmarks/wingsnest" />
+          <m_LibraryName text="TileBase" />
+        </Element>
+        <Element class="AssetObjects..StringValue">
+          <m_ParamName text="ConnectionType" />
+          <m_Value text="NONE" />
+        </Element>
+        <Element class="AssetObjects..StringValue">
+          <m_ParamName text="TerrainFollowMode" />
+          <m_Value text="Pivot Height" />
+        </Element>
+        <Element class="AssetObjects..StringValue">
+          <m_ParamName text="Cull Mode" />
+          <m_Value text="PERMANENT" />
+        </Element>
+      </m_Values>
+    </m_CookParams>
+    <m_position>
+      <x>0</x>
+      <y>0</y>
+      <z>0</z>
+    </m_position>
+    <m_orientation>
+      <x>0</x>
+      <y>0</y>
+      <z>0</z>
+    </m_orientation>
+    <m_Name text="NestFacadeWindows" />
+    <m_BoneName text="WingsNestSkyline" />
+    <m_ModelInstanceName text="WingsNestSkyline" />
+    <m_scale>1</m_scale>
+  </Element>
+</m_Points>

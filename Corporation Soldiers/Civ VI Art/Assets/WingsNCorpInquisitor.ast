@@ -1,0 +1,347 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetObjects..AssetInstance>
+  <m_BehaviorData>
+    <m_behaviorDataSets>
+      <m_animationBindings>
+        <m_Bindings>
+          <Element>
+            <m_SlotName text="ATTACK_A" />
+            <m_AnimationName text="WingsNCorpInquisitorJudgmentStrike" />
+          </Element>
+          <Element>
+            <m_SlotName text="IDLE_A" />
+            <m_AnimationName text="WingsNCorpInquisitorIdle" />
+          </Element>
+          <Element>
+            <m_SlotName text="RUN_A" />
+            <m_AnimationName text="WingsNCorpInquisitorAdvance" />
+          </Element>
+          </m_Bindings>
+      </m_animationBindings>
+      <m_timelineBindings>
+        <m_Bindings />
+      </m_timelineBindings>
+      <m_timelines>
+        <m_Timelines />
+      </m_timelines>
+      <m_attachmentPoints>
+        <m_Points />
+      </m_attachmentPoints>
+      <m_stateSet />
+    </m_behaviorDataSets>
+    <m_behaviorInstances />
+    <m_dsgName text="WingsSoldierStates" />
+    <m_referenceGeometryNames />
+  </m_BehaviorData>
+  <m_GeometrySet>
+    <m_ModelInstances>
+      <Element>
+        <m_Name text="N Corp Inquisitor Rig" />
+        <m_GeoName text="WingsNCorpInquisitor" />
+        <m_GroupStates>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat0" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Gunmetal bevel" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat1" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Honed steel" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat2" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Shadow leather" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat3" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Harness leather" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat4" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Antique brass" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat5" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Branch embroidery | N" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat6" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Accent shadow" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat7" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Shroud" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat8" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Campaign linen" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat9" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Rawhide binding" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat10" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Repair canvas" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat11" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Aged warm steel" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat12" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Edge of forged plate" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat13" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Dark riveted iron" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat14" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Smoked faceplate" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat15" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Vellum" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat16" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Rubric ink" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat17" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Stamped red wax" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat18" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Tempered hammer ferrule 0.18" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsNCorpInquisitorMat19" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Tempered hammer ferrule 0.81" />
+            <m_MeshName text="N Corp Inquisitor" />
+            <m_StateName text="Default" />
+          </Element>
+        </m_GroupStates>
+      </Element>
+    </m_ModelInstances>
+  </m_GeometrySet>
+  <m_SplineSet>
+    <m_Splines />
+  </m_SplineSet>
+  <m_CookParams>
+    <m_Values />
+  </m_CookParams>
+  <m_Version>
+    <major>1</major>
+    <minor>0</minor>
+    <build>0</build>
+    <revision>0</revision>
+  </m_Version>
+  <m_ParticleEffects />
+  <m_Geometries />
+  <m_Animations />
+  <m_Materials />
+  <m_ClassName text="Unit" />
+  <m_DataFiles />
+  <m_Name text="WingsNCorpInquisitor" />
+  <m_Description text="" />
+  <m_Tags />
+</AssetObjects..AssetInstance>

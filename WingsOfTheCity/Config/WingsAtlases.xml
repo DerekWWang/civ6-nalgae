@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GameInfo>
+  <IconTextureAtlases>
+    <Row Name="WINGS_EMBLEMS" IconSize="16" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS16.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="20" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS20.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="22" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS22.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="24" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS24.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="26" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS26.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="30" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS30.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="32" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS32.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="36" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS36.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="38" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS38.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="40" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS40.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="44" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS44.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="45" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS45.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="48" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS48.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="50" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS50.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="55" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS55.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="60" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS60.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="64" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS64.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="65" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS65.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="70" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS70.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="72" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS72.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="75" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS75.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="80" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS80.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="85" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS85.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="90" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS90.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="92" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS92.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="100" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS100.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="110" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS110.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="128" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS128.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="200" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS200.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="216" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS216.dds" />
+    <Row Name="WINGS_EMBLEMS" IconSize="256" IconsPerRow="4" IconsPerColumn="3" Filename="WingsEMBLEMS256.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="16" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS16.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="20" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS20.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="22" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS22.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="24" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS24.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="26" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS26.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="30" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS30.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="32" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS32.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="36" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS36.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="38" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS38.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="40" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS40.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="44" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS44.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="45" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS45.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="48" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS48.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="50" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS50.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="55" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS55.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="60" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS60.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="64" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS64.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="65" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS65.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="70" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS70.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="72" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS72.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="75" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS75.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="80" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS80.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="85" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS85.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="90" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS90.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="92" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS92.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="100" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS100.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="110" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS110.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="128" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS128.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="200" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS200.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="216" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS216.dds" />
+    <Row Name="WINGS_PORTRAITS" IconSize="256" IconsPerRow="4" IconsPerColumn="3" Filename="WingsPORTRAITS256.dds" />
+    <Row Name="WINGS_PRODUCTS" IconSize="22" IconsPerRow="4" IconsPerColumn="6" Filename="WingsProducts22.dds" Baseline="6" />
+    <Row Name="WINGS_PRODUCTS" IconSize="32" IconsPerRow="4" IconsPerColumn="6" Filename="WingsProducts32.dds" />
+    <Row Name="WINGS_PRODUCTS" IconSize="38" IconsPerRow="4" IconsPerColumn="6" Filename="WingsProducts38.dds" />
+    <Row Name="WINGS_PRODUCTS" IconSize="50" IconsPerRow="4" IconsPerColumn="6" Filename="WingsProducts50.dds" />
+    <Row Name="WINGS_PRODUCTS" IconSize="64" IconsPerRow="4" IconsPerColumn="6" Filename="WingsProducts64.dds" />
+    <Row Name="WINGS_PRODUCTS" IconSize="80" IconsPerRow="4" IconsPerColumn="6" Filename="WingsProducts80.dds" />
+    <Row Name="WINGS_PRODUCTS" IconSize="128" IconsPerRow="4" IconsPerColumn="6" Filename="WingsProducts128.dds" />
+    <Row Name="WINGS_PRODUCTS" IconSize="256" IconsPerRow="4" IconsPerColumn="6" Filename="WingsProducts256.dds" />
+    <Row Name="WINGS_UNIT_PORTRAITS" IconSize="22" IconsPerRow="4" IconsPerColumn="3" Filename="WingsUnitPortraits22.dds" />
+    <Row Name="WINGS_UNIT_PORTRAITS" IconSize="32" IconsPerRow="4" IconsPerColumn="3" Filename="WingsUnitPortraits32.dds" />
+    <Row Name="WINGS_UNIT_PORTRAITS" IconSize="38" IconsPerRow="4" IconsPerColumn="3" Filename="WingsUnitPortraits38.dds" />
+    <Row Name="WINGS_UNIT_PORTRAITS" IconSize="50" IconsPerRow="4" IconsPerColumn="3" Filename="WingsUnitPortraits50.dds" />
+    <Row Name="WINGS_UNIT_PORTRAITS" IconSize="64" IconsPerRow="4" IconsPerColumn="3" Filename="WingsUnitPortraits64.dds" />
+    <Row Name="WINGS_UNIT_PORTRAITS" IconSize="70" IconsPerRow="4" IconsPerColumn="3" Filename="WingsUnitPortraits70.dds" />
+    <Row Name="WINGS_UNIT_PORTRAITS" IconSize="80" IconsPerRow="4" IconsPerColumn="3" Filename="WingsUnitPortraits80.dds" />
+    <Row Name="WINGS_UNIT_PORTRAITS" IconSize="95" IconsPerRow="4" IconsPerColumn="3" Filename="WingsUnitPortraits95.dds" />
+    <Row Name="WINGS_UNIT_PORTRAITS" IconSize="128" IconsPerRow="4" IconsPerColumn="3" Filename="WingsUnitPortraits128.dds" />
+    <Row Name="WINGS_UNIT_PORTRAITS" IconSize="200" IconsPerRow="4" IconsPerColumn="3" Filename="WingsUnitPortraits200.dds" />
+    <Row Name="WINGS_UNIT_PORTRAITS" IconSize="256" IconsPerRow="4" IconsPerColumn="3" Filename="WingsUnitPortraits256.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="16" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons16.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="20" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons20.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="22" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons22.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="24" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons24.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="26" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons26.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="30" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons30.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="32" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons32.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="36" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons36.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="38" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons38.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="40" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons40.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="44" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons44.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="45" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons45.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="48" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons48.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="50" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons50.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="55" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons55.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="60" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons60.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="64" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons64.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="65" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons65.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="70" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons70.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="72" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons72.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="75" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons75.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="80" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons80.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="85" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons85.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="90" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons90.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="92" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons92.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="100" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons100.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="110" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons110.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="128" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons128.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="200" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons200.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="216" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons216.dds" />
+    <Row Name="WINGS_DECISIVE_WEAPONS" IconSize="256" IconsPerRow="4" IconsPerColumn="1" Filename="WingsDecisiveWeapons256.dds" />
+    <Row Name="WINGS_BUILDINGS" IconSize="22" IconsPerRow="3" IconsPerColumn="3" Filename="WingsBuildings22.dds" />
+    <Row Name="WINGS_BUILDINGS" IconSize="32" IconsPerRow="3" IconsPerColumn="3" Filename="WingsBuildings32.dds" />
+    <Row Name="WINGS_BUILDINGS" IconSize="38" IconsPerRow="3" IconsPerColumn="3" Filename="WingsBuildings38.dds" />
+    <Row Name="WINGS_BUILDINGS" IconSize="50" IconsPerRow="3" IconsPerColumn="3" Filename="WingsBuildings50.dds" />
+    <Row Name="WINGS_BUILDINGS" IconSize="64" IconsPerRow="3" IconsPerColumn="3" Filename="WingsBuildings64.dds" />
+    <Row Name="WINGS_BUILDINGS" IconSize="80" IconsPerRow="3" IconsPerColumn="3" Filename="WingsBuildings80.dds" />
+    <Row Name="WINGS_BUILDINGS" IconSize="128" IconsPerRow="3" IconsPerColumn="3" Filename="WingsBuildings128.dds" />
+    <Row Name="WINGS_BUILDINGS" IconSize="256" IconsPerRow="3" IconsPerColumn="3" Filename="WingsBuildings256.dds" />
+  </IconTextureAtlases>
+  <IconDefinitions>
+    <Row Name="ICON_CIVILIZATION_WINGS_G" Atlas="WINGS_EMBLEMS" Index="0" />
+    <Row Name="ICON_LEADER_WINGS_G" Atlas="WINGS_PORTRAITS" Index="0" />
+    <Row Name="ICON_CIVILIZATION_WINGS_H" Atlas="WINGS_EMBLEMS" Index="1" />
+    <Row Name="ICON_LEADER_WINGS_H" Atlas="WINGS_PORTRAITS" Index="1" />
+    <Row Name="ICON_CIVILIZATION_WINGS_K" Atlas="WINGS_EMBLEMS" Index="2" />
+    <Row Name="ICON_LEADER_WINGS_K" Atlas="WINGS_PORTRAITS" Index="2" />
+    <Row Name="ICON_CIVILIZATION_WINGS_L" Atlas="WINGS_EMBLEMS" Index="3" />
+    <Row Name="ICON_LEADER_WINGS_L" Atlas="WINGS_PORTRAITS" Index="3" />
+    <Row Name="ICON_CIVILIZATION_WINGS_N" Atlas="WINGS_EMBLEMS" Index="4" />
+    <Row Name="ICON_LEADER_WINGS_N" Atlas="WINGS_PORTRAITS" Index="4" />
+    <Row Name="ICON_CIVILIZATION_WINGS_R" Atlas="WINGS_EMBLEMS" Index="5" />
+    <Row Name="ICON_LEADER_WINGS_R" Atlas="WINGS_PORTRAITS" Index="5" />
+    <Row Name="ICON_CIVILIZATION_WINGS_T" Atlas="WINGS_EMBLEMS" Index="6" />
+    <Row Name="ICON_LEADER_WINGS_T" Atlas="WINGS_PORTRAITS" Index="6" />
+    <Row Name="ICON_CIVILIZATION_WINGS_W" Atlas="WINGS_EMBLEMS" Index="7" />
+    <Row Name="ICON_LEADER_WINGS_W" Atlas="WINGS_PORTRAITS" Index="7" />
+    <Row Name="ICON_RESOURCE_WINGS_AUGMENTATIONS" Atlas="WINGS_PRODUCTS" Index="0" />
+    <Row Name="RESOURCE_WINGS_AUGMENTATIONS" Atlas="WINGS_PRODUCTS" Index="0" />
+    <Row Name="ICON_RESOURCE_WINGS_BOLUS" Atlas="WINGS_PRODUCTS" Index="1" />
+    <Row Name="RESOURCE_WINGS_BOLUS" Atlas="WINGS_PRODUCTS" Index="1" />
+    <Row Name="ICON_RESOURCE_WINGS_SOLUTION" Atlas="WINGS_PRODUCTS" Index="2" />
+    <Row Name="RESOURCE_WINGS_SOLUTION" Atlas="WINGS_PRODUCTS" Index="2" />
+    <Row Name="ICON_RESOURCE_WINGS_SUFFERING" Atlas="WINGS_PRODUCTS" Index="3" />
+    <Row Name="RESOURCE_WINGS_SUFFERING" Atlas="WINGS_PRODUCTS" Index="3" />
+    <Row Name="ICON_RESOURCE_WINGS_HEALING_PRODUCT" Atlas="WINGS_PRODUCTS" Index="4" />
+    <Row Name="RESOURCE_WINGS_HEALING_PRODUCT" Atlas="WINGS_PRODUCTS" Index="4" />
+    <Row Name="ICON_RESOURCE_WINGS_HP_BULLETS" Atlas="WINGS_PRODUCTS" Index="5" />
+    <Row Name="RESOURCE_WINGS_HP_BULLETS" Atlas="WINGS_PRODUCTS" Index="5" />
+    <Row Name="ICON_RESOURCE_WINGS_BATTER" Atlas="WINGS_PRODUCTS" Index="6" />
+    <Row Name="RESOURCE_WINGS_BATTER" Atlas="WINGS_PRODUCTS" Index="6" />
+    <Row Name="ICON_RESOURCE_WINGS_ENTERTAINMENT" Atlas="WINGS_PRODUCTS" Index="7" />
+    <Row Name="RESOURCE_WINGS_ENTERTAINMENT" Atlas="WINGS_PRODUCTS" Index="7" />
+    <Row Name="ICON_RESOURCE_WINGS_TRAINING" Atlas="WINGS_PRODUCTS" Index="8" />
+    <Row Name="RESOURCE_WINGS_TRAINING" Atlas="WINGS_PRODUCTS" Index="8" />
+    <Row Name="ICON_RESOURCE_WINGS_PACKAGED_TIME" Atlas="WINGS_PRODUCTS" Index="9" />
+    <Row Name="RESOURCE_WINGS_PACKAGED_TIME" Atlas="WINGS_PRODUCTS" Index="9" />
+    <Row Name="ICON_RESOURCE_WINGS_COMMERCIAL_TIME" Atlas="WINGS_PRODUCTS" Index="10" />
+    <Row Name="RESOURCE_WINGS_COMMERCIAL_TIME" Atlas="WINGS_PRODUCTS" Index="10" />
+    <Row Name="ICON_RESOURCE_WINGS_ENKEPHALIN" Atlas="WINGS_PRODUCTS" Index="11" />
+    <Row Name="RESOURCE_WINGS_ENKEPHALIN" Atlas="WINGS_PRODUCTS" Index="11" />
+    <Row Name="ICON_BUILDING_WINGS_GENETIC_RESEARCH_LAB" Atlas="WINGS_BUILDINGS" Index="0" />
+    <Row Name="ICON_BUILDING_WINGS_BOLUS_LAB" Atlas="WINGS_BUILDINGS" Index="1" />
+    <Row Name="ICON_BUILDING_WINGS_TEARFUL_HOME" Atlas="WINGS_BUILDINGS" Index="2" />
+    <Row Name="ICON_BUILDING_WINGS_GRAND_MAGISIN" Atlas="WINGS_BUILDINGS" Index="3" />
+    <Row Name="ICON_BUILDING_WINGS_SUICIDE_VENDING_MACHINE" Atlas="WINGS_BUILDINGS" Index="4" />
+    <Row Name="ICON_BUILDING_WINGS_HATCHERY" Atlas="WINGS_BUILDINGS" Index="5" />
+    <Row Name="ICON_BUILDING_WINGS_WARP_STATION" Atlas="WINGS_BUILDINGS" Index="6" />
+    <Row Name="ICON_BUILDING_WINGS_CONTAINMENT" Atlas="WINGS_BUILDINGS" Index="7" />
+    <Row Name="ICON_BUILDING_WINGS_SYNCHRONIZATION_CLOCK" Atlas="WINGS_BUILDINGS" Index="8" />
+    <Row Name="ICON_PROJECT_WINGS_TT2" Atlas="WINGS_BUILDINGS" Index="8" />
+    <Row Name="ICON_PROJECT_WINGS_TT4" Atlas="WINGS_PRODUCTS" Index="10" />
+    <Row Name="ICON_DISTRICT_WINGS_NEST" Atlas="WINGS_PRODUCTS" Index="12" />
+    <Row Name="ICON_PROJECT_NEST_DEVELOPMENT" Atlas="WINGS_PRODUCTS" Index="12" />
+    <Row Name="ICON_UNIT_WINGS_FIXER_PORTRAIT" Atlas="WINGS_PRODUCTS" Index="13" />
+    <Row Name="ICON_CIVILIZATION_WINGS_S" Atlas="WINGS_EMBLEMS" Index="8" />
+    <Row Name="ICON_LEADER_WINGS_S" Atlas="WINGS_PORTRAITS" Index="8" />
+    <Row Name="ICON_CIVILIZATION_WINGS_U" Atlas="WINGS_EMBLEMS" Index="9" />
+    <Row Name="ICON_LEADER_WINGS_U" Atlas="WINGS_PORTRAITS" Index="9" />
+    <Row Name="RESOURCE_WINGS_AGRO_PRODUCT" Atlas="WINGS_PRODUCTS" Index="14" />
+    <Row Name="ICON_RESOURCE_WINGS_AGRO_PRODUCT" Atlas="WINGS_PRODUCTS" Index="14" />
+    <Row Name="RESOURCE_WINGS_MERMAID_PRODUCT" Atlas="WINGS_PRODUCTS" Index="15" />
+    <Row Name="ICON_RESOURCE_WINGS_MERMAID_PRODUCT" Atlas="WINGS_PRODUCTS" Index="15" />
+    <Row Name="RESOURCE_WINGS_WHALE_OIL" Atlas="WINGS_PRODUCTS" Index="16" />
+    <Row Name="ICON_RESOURCE_WINGS_WHALE_OIL" Atlas="WINGS_PRODUCTS" Index="16" />
+    <Row Name="RESOURCE_WINGS_UNNATURAL_WHALES" Atlas="WINGS_PRODUCTS" Index="17" />
+    <Row Name="ICON_RESOURCE_WINGS_UNNATURAL_WHALES" Atlas="WINGS_PRODUCTS" Index="17" />
+    <Row Name="ICON_UNIT_WINGS_GREAT_WHALE_PORTRAIT" Atlas="WINGS_PRODUCTS" Index="17" />
+    <Row Name="ICON_UNIT_WINGS_CLOUDBLADE_PORTRAIT" Atlas="WINGS_PRODUCTS" Index="18" />
+    <Row Name="ICON_UNIT_WINGS_DUJEONG_BRIGANDINE_PORTRAIT" Atlas="WINGS_PRODUCTS" Index="19" />
+    <Row Name="ICON_UNIT_WINGS_DUJEONG_BRIGANDINE_MODERN_PORTRAIT" Atlas="WINGS_PRODUCTS" Index="19" />
+    <Row Name="ICON_UNIT_WINGS_FISHERMAN_PORTRAIT" Atlas="WINGS_PRODUCTS" Index="20" />
+    <Row Name="ICON_UNIT_WINGS_BATTLESHIP_PORTRAIT" Atlas="WINGS_PRODUCTS" Index="21" />
+    <Row Name="ICON_BUILDING_WINGS_SEOHUN_GARDEN" Atlas="WINGS_PRODUCTS" Index="22" />
+    <Row Name="ICON_BUILDING_WINGS_PORTSHIP" Atlas="WINGS_PRODUCTS" Index="23" />
+  </IconDefinitions>
+</GameInfo>

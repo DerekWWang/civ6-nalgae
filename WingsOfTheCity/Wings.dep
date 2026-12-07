@@ -1,0 +1,398 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetObjects..GameDependencyData>
+  <ID>
+    <name text="WingsOfTheCity" />
+    <id text="5f2d106c-a333-4347-9fb6-18eb239a0f21" />
+  </ID>
+  <RequiredGameArtIDs>
+    <Element>
+      <name text="Civ6" />
+      <id text="cb2f71b7-843e-4af3-9ca7-992acda9c195" />
+    </Element>
+  </RequiredGameArtIDs>
+  <SystemDependencies>
+    <Element>
+      <ConsumerName text="Units" />
+      <ArtDefDependencyPaths>
+        <Element text="Units.artdef" />
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="Unit_Bins.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies>
+        <Element text="Unit" />
+      </LibraryDependencies>
+      <LoadsLibraries>true</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="Landmarks" />
+      <ArtDefDependencyPaths>
+        <Element text="Civilizations.artdef" />
+        <Element text="Improvements.artdef" />
+        <Element text="Buildings.artdef" />
+        <Element text="StrategicView.artdef" />
+        <Element text="Landmarks.artdef" />
+        <Element text="Districts.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies>
+        <Element text="TileBase" />
+      </LibraryDependencies>
+      <LoadsLibraries>true</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="Farms" />
+      <ArtDefDependencyPaths>
+        <Element text="Improvements.artdef" />
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies>
+        <Element text="TileBase" />
+      </LibraryDependencies>
+      <LoadsLibraries>true</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="StrategicView_Properties" />
+      <ArtDefDependencyPaths>
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="StrategicView_Sprite" />
+      <ArtDefDependencyPaths>
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies>
+        <Element text="StrategicView_Sprite" />
+      </LibraryDependencies>
+      <LoadsLibraries>true</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="StrategicView_Route" />
+      <ArtDefDependencyPaths>
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="StrategicView_TerrainType" />
+      <ArtDefDependencyPaths>
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="StrategicView_TerrainBlendCorners" />
+      <ArtDefDependencyPaths>
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="StrategicView_TerrainBlend" />
+      <ArtDefDependencyPaths>
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="Terrain" />
+      <ArtDefDependencyPaths>
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="VFX" />
+      <ArtDefDependencyPaths>
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="Terrains" />
+      <ArtDefDependencyPaths>
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="Features" />
+      <ArtDefDependencyPaths>
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="Civilizations" />
+      <ArtDefDependencyPaths>
+        <Element text="Civilizations.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="Cultures" />
+      <ArtDefDependencyPaths>
+        <Element text="Civilizations.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="Resources" />
+      <ArtDefDependencyPaths>
+        <Element text="Resources.artdef" />
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="Improvements" />
+      <ArtDefDependencyPaths>
+        <Element text="Improvements.artdef" />
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="WorldView_Translate" />
+      <ArtDefDependencyPaths>
+        <Element text="Buildings.artdef" />
+        <Element text="Improvements.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="StrategicView.artdef" />
+        <Element text="Districts.artdef" />
+        <Element text="Landmarks.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="StrategicView_Translate" />
+      <ArtDefDependencyPaths>
+        <Element text="Improvements.artdef" />
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="Audio" />
+      <ArtDefDependencyPaths>
+        <Element text="Civilizations.artdef" />
+        <Element text="Units.artdef" />
+        <Element text="Improvements.artdef" />
+        <Element text="Leaders.artdef" />
+        <Element text="Buildings.artdef" />
+        <Element text="StrategicView.artdef" />
+        <Element text="Districts.artdef" />
+        <Element text="Landmarks.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="LeaderLighting" />
+      <ArtDefDependencyPaths>
+        <Element text="Leaders.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="Leaders" />
+      <ArtDefDependencyPaths>
+        <Element text="Leaders.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="LeaderFallback" />
+      <ArtDefDependencyPaths>
+        <Element text="FallbackLeaders.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="IndirectGrid" />
+      <ArtDefDependencyPaths>
+        <Element text="Improvements.artdef" />
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="UnitSimulation" />
+      <ArtDefDependencyPaths>
+        <Element text="Improvements.artdef" />
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies />
+      <LoadsLibraries>false</LoadsLibraries>
+    </Element>
+    <Element>
+      <ConsumerName text="WonderMovie" />
+      <ArtDefDependencyPaths>
+        <Element text="WonderMovie.artdef" />
+        <Element text="GameLighting.artdef" />
+      </ArtDefDependencyPaths>
+      <LibraryDependencies>
+        <Element text="WonderMovie" />
+        <Element text="TileBase" />
+        <Element text="GameLighting" />
+        <Element text="ColorKey" />
+      </LibraryDependencies>
+      <LoadsLibraries>true</LoadsLibraries>
+    </Element>
+  </SystemDependencies>
+  <ArtDefDependencies>
+    <Element>
+      <ArtDefPath text="Buildings.artdef" />
+      <ArtDefDependencyPaths>
+        <Element text="Buildings.artdef" />
+        <Element text="StrategicView.artdef" />
+      </ArtDefDependencyPaths>
+    </Element>
+    <Element>
+      <ArtDefPath text="Civilizations.artdef" />
+      <ArtDefDependencyPaths>
+        <Element text="Civilizations.artdef" />
+      </ArtDefDependencyPaths>
+    </Element>
+    <Element>
+      <ArtDefPath text="FallbackLeaders.artdef" />
+      <ArtDefDependencyPaths />
+    </Element>
+    <Element>
+      <ArtDefPath text="Improvements.artdef" />
+      <ArtDefDependencyPaths>
+        <Element text="StrategicView.artdef" />
+        <Element text="Improvements.artdef" />
+        <Element text="Landmarks.artdef" />
+        <Element text="Walls.artdef" />
+      </ArtDefDependencyPaths>
+    </Element>
+    <Element>
+      <ArtDefPath text="Leaders.artdef" />
+      <ArtDefDependencyPaths />
+    </Element>
+    <Element>
+      <ArtDefPath text="Units.artdef" />
+      <ArtDefDependencyPaths>
+        <Element text="Units.artdef" />
+      </ArtDefDependencyPaths>
+    </Element>
+    <Element>
+      <ArtDefPath text="Unit_Bins.artdef" />
+      <ArtDefDependencyPaths />
+    </Element>
+    <Element>
+      <ArtDefPath text="WonderMovie.artdef" />
+      <ArtDefDependencyPaths>
+        <Element text="WonderMovie.artdef" />
+        <Element text="GameLighting.artdef" />
+      </ArtDefDependencyPaths>
+    </Element>
+    <Element>
+      <ArtDefPath text="StrategicView.artdef" />
+      <ArtDefDependencyPaths>
+        <Element text="StrategicView.artdef" />
+        <Element text="Buildings.artdef" />
+      </ArtDefDependencyPaths>
+    </Element>
+    <Element>
+      <ArtDefPath text="Districts.artdef" />
+      <ArtDefDependencyPaths>
+        <Element text="Landmarks.artdef" />
+        <Element text="StrategicView.artdef" />
+        <Element text="Districts.artdef" />
+      </ArtDefDependencyPaths>
+    </Element>
+    <Element>
+      <ArtDefPath text="Landmarks.artdef" />
+      <ArtDefDependencyPaths>
+        <Element text="CityGenerators.artdef" />
+        <Element text="Buildings.artdef" />
+        <Element text="Civilizations.artdef" />
+        <Element text="Landmarks.artdef" />
+        <Element text="Cultures.artdef" />
+      </ArtDefDependencyPaths>
+    </Element>
+  </ArtDefDependencies>
+  <LibraryDependencies>
+    <Element>
+      <LibraryName text="Unit" />
+      <PackageDependencies>
+        <Element text="units/wingssoldiers.blp" />
+        <Element text="units/wingswhale.blp" />
+        <Element text="units/wingsbrigandine.blp" />
+      </PackageDependencies>
+    </Element>
+    <Element>
+      <LibraryName text="WonderMovie" />
+      <PackageDependencies>
+        <Element text="wonders/wingsmagasin.blp" />
+      </PackageDependencies>
+    </Element>
+    <Element>
+      <LibraryName text="StrategicView_Sprite" />
+      <PackageDependencies>
+        <Element text="strategicview/wingsmagasin.blp" />
+      </PackageDependencies>
+    </Element>
+    <Element>
+      <LibraryName text="TileBase" />
+      <PackageDependencies>
+        <Element text="landmarks/wingsnest.blp" />
+      </PackageDependencies>
+    </Element>
+  </LibraryDependencies>
+</AssetObjects..GameDependencyData>

@@ -1,0 +1,124 @@
+-- The three natural resources are placed in the Great Lakes by WingsU.
+-- Frequency zero and no distribution rows keep them off the rest of the map.
+CREATE TEMP TABLE WingsUSea (id TEXT PRIMARY KEY, source TEXT);
+INSERT INTO WingsUSea VALUES
+ ('RESOURCE_WINGS_UNNATURAL_WHALES','RESOURCE_WHALES'),
+ ('RESOURCE_WINGS_UNNATURAL_CRABS','RESOURCE_CRABS'),
+ ('RESOURCE_WINGS_UNNATURAL_OYSTERS','RESOURCE_PEARLS');
+INSERT INTO Types(Type,Kind) SELECT id,'KIND_RESOURCE' FROM WingsUSea;
+INSERT INTO Resources(ResourceType,Name,ResourceClassType,Frequency,SeaFrequency)
+ SELECT id,'LOC_'||id||'_NAME','RESOURCECLASS_BONUS',0,0 FROM WingsUSea;
+INSERT INTO Resource_YieldChanges(ResourceType,YieldType,YieldChange)
+ SELECT id,YieldType,YieldChange FROM WingsUSea JOIN Resource_YieldChanges ON ResourceType=source;
+INSERT INTO Improvement_ValidResources(ImprovementType,ResourceType,MustRemoveFeature)
+ SELECT 'IMPROVEMENT_FISHING_BOATS',id,0 FROM WingsUSea;
+DROP TABLE WingsUSea;
+INSERT INTO Types(Type,Kind) VALUES
+ ('RESOURCE_WINGS_WHALE_OIL','KIND_RESOURCE'),
+ ('RESOURCE_WINGS_MERMAID_PRODUCT','KIND_RESOURCE'),
+ ('UNIT_WINGS_FISHERMAN','KIND_UNIT'),('UNIT_WINGS_BATTLESHIP','KIND_UNIT'),
+ ('UNIT_WINGS_GREAT_WHALE','KIND_UNIT'),('ABILITY_WINGS_HIGH_SEAS','KIND_ABILITY'),
+ ('BUILDING_WINGS_PORTSHIP','KIND_BUILDING'),('BUILDING_WINGS_SEALIFE_WORKS','KIND_BUILDING'),
+ ('PROJECT_WINGS_PROCESS_SEALIFE','KIND_PROJECT');
+INSERT INTO Resources(ResourceType,Name,ResourceClassType,Happiness,Frequency) VALUES
+ ('RESOURCE_WINGS_WHALE_OIL','LOC_RESOURCE_WINGS_WHALE_OIL_NAME','RESOURCECLASS_STRATEGIC',0,0),
+ ('RESOURCE_WINGS_MERMAID_PRODUCT','LOC_RESOURCE_WINGS_MERMAID_PRODUCT_NAME','RESOURCECLASS_LUXURY',0,0);
+INSERT INTO Resource_Consumption(ResourceType,Accumulate,StockpileCap) VALUES ('RESOURCE_WINGS_WHALE_OIL',1,999);
+INSERT OR IGNORE INTO StartBiasTerrains VALUES ('CIVILIZATION_WINGS_U','TERRAIN_COAST',1);
+INSERT OR IGNORE INTO StartBiasResources VALUES ('CIVILIZATION_WINGS_U','RESOURCE_WHALES',1);
+INSERT INTO NamedOceans VALUES ('NAMED_OCEAN_WINGS_GREAT_LAKES','LOC_WINGS_GREAT_LAKES_NAME');
+INSERT INTO NamedOceanCivilizations VALUES ('NAMED_OCEAN_WINGS_GREAT_LAKES','CIVILIZATION_WINGS_U');
+
+INSERT INTO Units(UnitType,Name,Description,BaseSightRange,BaseMoves,Combat,Domain,FormationClass,Cost,TraitType,
+ PurchaseYield,CanCapture,CanTrain,AllowBarbarians,StrategicResource,AdvisorType,ZoneOfControl)
+ VALUES ('UNIT_WINGS_FISHERMAN','LOC_UNIT_WINGS_FISHERMAN_NAME','LOC_UNIT_WINGS_FISHERMAN_DESCRIPTION',
+ 2,4,0,'DOMAIN_SEA','FORMATION_CLASS_CIVILIAN',45,'TRAIT_WINGS_U','YIELD_GOLD',0,1,0,'RESOURCE_WINGS_WHALE_OIL','ADVISOR_GENERIC',0);
+INSERT INTO Units(UnitType,Name,Description,BaseSightRange,BaseMoves,Combat,RangedCombat,Range,Domain,FormationClass,
+ Cost,TraitType,PromotionClass,PrereqTech,StrategicResource,PurchaseYield,Maintenance,CanTargetAir,AntiAirCombat,
+ PseudoYieldType,AdvisorType,CanTrain,AllowBarbarians,CanCapture)
+ SELECT 'UNIT_WINGS_BATTLESHIP','LOC_UNIT_WINGS_BATTLESHIP_NAME','LOC_UNIT_WINGS_BATTLESHIP_DESCRIPTION',
+ BaseSightRange,BaseMoves,Combat,RangedCombat,Range,Domain,FormationClass,Cost,'TRAIT_WINGS_U',
+ PromotionClass,PrereqTech,'RESOURCE_WINGS_WHALE_OIL',PurchaseYield,Maintenance,CanTargetAir,AntiAirCombat,
+ PseudoYieldType,AdvisorType,1,0,CanCapture FROM Units WHERE UnitType='UNIT_BATTLESHIP'
+ UNION ALL SELECT 'UNIT_WINGS_GREAT_WHALE','LOC_UNIT_WINGS_GREAT_WHALE_NAME','LOC_UNIT_WINGS_GREAT_WHALE_DESCRIPTION',
+ 2,3,Combat,0,0,Domain,FormationClass,Cost,NULL,PromotionClass,NULL,NULL,NULL,0,0,0,PseudoYieldType,AdvisorType,0,1,0
+ FROM Units WHERE UnitType='UNIT_IRONCLAD';
+INSERT INTO Units_XP2(UnitType,ResourceCost) VALUES ('UNIT_WINGS_FISHERMAN',2),('UNIT_WINGS_BATTLESHIP',20);
+INSERT INTO UnitReplaces VALUES ('UNIT_WINGS_BATTLESHIP','UNIT_BATTLESHIP');
+INSERT INTO UnitUpgrades SELECT 'UNIT_WINGS_BATTLESHIP',UpgradeUnit FROM UnitUpgrades WHERE Unit='UNIT_BATTLESHIP';
+INSERT INTO TypeTags SELECT 'UNIT_WINGS_BATTLESHIP',Tag FROM TypeTags WHERE Type='UNIT_BATTLESHIP';
+INSERT INTO TypeTags SELECT 'UNIT_WINGS_GREAT_WHALE',Tag FROM TypeTags WHERE Type='UNIT_IRONCLAD';
+INSERT INTO UnitAiInfos SELECT 'UNIT_WINGS_BATTLESHIP',AiType FROM UnitAiInfos WHERE UnitType='UNIT_BATTLESHIP';
+INSERT INTO UnitAiInfos SELECT 'UNIT_WINGS_GREAT_WHALE',AiType FROM UnitAiInfos WHERE UnitType='UNIT_IRONCLAD';
+INSERT INTO UnitAiInfos(UnitType,AiType) VALUES ('UNIT_WINGS_FISHERMAN','UNITTYPE_CIVILIAN'),('UNIT_WINGS_FISHERMAN','UNITAI_EXPLORE');
+INSERT INTO Tags(Tag,Vocabulary) VALUES ('CLASS_WINGS_HIGH_SEAS','ABILITY_CLASS');
+INSERT INTO TypeTags VALUES ('UNIT_WINGS_FISHERMAN','CLASS_WINGS_HIGH_SEAS'),('ABILITY_WINGS_HIGH_SEAS','CLASS_WINGS_HIGH_SEAS');
+INSERT INTO UnitAbilities(UnitAbilityType,Name,Description)
+ VALUES ('ABILITY_WINGS_HIGH_SEAS','LOC_UNIT_WINGS_FISHERMAN_NAME','LOC_UNIT_WINGS_FISHERMAN_DESCRIPTION');
+INSERT INTO Modifiers(ModifierId,ModifierType) VALUES ('WINGS_U_OPEN_SEAS','MODIFIER_PLAYER_UNIT_ADJUST_ENTER_FOREIGN_LANDS');
+INSERT INTO ModifierArguments(ModifierId,Name,Value) VALUES ('WINGS_U_OPEN_SEAS','Enter',1);
+INSERT INTO UnitAbilityModifiers VALUES ('ABILITY_WINGS_HIGH_SEAS','WINGS_U_OPEN_SEAS');
+
+INSERT INTO Buildings(BuildingType,Name,PrereqDistrict,Cost,InternalOnly,MustPurchase) VALUES
+ ('BUILDING_WINGS_PORTSHIP','LOC_WINGS_PORTSHIP_NAME','DISTRICT_CITY_CENTER',1,1,1),
+ ('BUILDING_WINGS_SEALIFE_WORKS','LOC_PROJECT_WINGS_PROCESS_SEALIFE_NAME','DISTRICT_CITY_CENTER',1,1,1);
+INSERT INTO Projects(ProjectType,Name,ShortName,Description,Cost,RequiredBuilding,MaxPlayerInstances,AdvisorType)
+ VALUES ('PROJECT_WINGS_PROCESS_SEALIFE','LOC_PROJECT_WINGS_PROCESS_SEALIFE_NAME','LOC_PROJECT_WINGS_PROCESS_SEALIFE_NAME',
+ 'LOC_PROJECT_WINGS_PROCESS_SEALIFE_DESCRIPTION',35,'BUILDING_WINGS_SEALIFE_WORKS',NULL,'ADVISOR_GENERIC');
+-- Each completion assigns one local improved site to a permanent export stream until it is pillaged or lost.
+CREATE TEMP TABLE WingsUCopyBits(n INTEGER PRIMARY KEY);
+INSERT INTO WingsUCopyBits VALUES (1),(2),(4),(8),(16),(32),(64),(128),(256);
+CREATE TEMP TABLE WingsUImports(resource TEXT PRIMARY KEY);
+INSERT INTO WingsUImports VALUES ('RESOURCE_WINGS_MERMAID_PRODUCT');
+INSERT OR IGNORE INTO WingsUImports SELECT DISTINCT r.ResourceType FROM Resources r
+ JOIN Improvement_ValidResources i ON i.ResourceType=r.ResourceType
+ WHERE i.ImprovementType='IMPROVEMENT_FISHING_BOATS' AND r.ResourceClassType='RESOURCECLASS_LUXURY';
+CREATE TEMP TABLE WingsUGrants AS SELECT 'BUILDING_WINGS_U_SUPPLY_'||resource||'_'||n AS id,resource,n FROM WingsUImports,WingsUCopyBits;
+INSERT INTO Types(Type,Kind) SELECT id,'KIND_BUILDING' FROM WingsUGrants;
+INSERT INTO Buildings(BuildingType,Name,PrereqDistrict,Cost,InternalOnly,MustPurchase)
+ SELECT id,'LOC_'||resource||'_NAME','DISTRICT_CITY_CENTER',1,1,1 FROM WingsUGrants;
+INSERT INTO Modifiers(ModifierId,ModifierType) SELECT id,'MODIFIER_SINGLE_CITY_GRANT_RESOURCE_IN_CITY' FROM WingsUGrants;
+INSERT INTO ModifierArguments(ModifierId,Name,Value) SELECT id,'ResourceType',resource FROM WingsUGrants
+ UNION ALL SELECT id,'Amount',n FROM WingsUGrants;
+INSERT INTO BuildingModifiers SELECT id,id FROM WingsUGrants;
+DROP TABLE WingsUGrants;
+DROP TABLE WingsUImports;
+DROP TABLE WingsUCopyBits;
+
+-- Gathering Storm recomputes each building's additional load as its owning city changes hands.
+INSERT INTO Types(Type,Kind) VALUES ('WINGS_U_CITIES_REQUIRE_POWER','KIND_MODIFIER');
+INSERT INTO DynamicModifiers VALUES ('WINGS_U_CITIES_REQUIRE_POWER','COLLECTION_PLAYER_CITIES','EFFECT_ADJUST_CITY_REQUIRED_POWER');
+CREATE TEMP TABLE WingsUPower AS SELECT BuildingType AS b, RequiredPower AS n FROM Buildings_XP2 WHERE RequiredPower>0;
+INSERT INTO Requirements(RequirementId,RequirementType) SELECT 'WINGS_U_HAS_'||b,'REQUIREMENT_CITY_HAS_BUILDING' FROM WingsUPower;
+INSERT INTO RequirementArguments(RequirementId,Name,Value) SELECT 'WINGS_U_HAS_'||b,'BuildingType',b FROM WingsUPower;
+INSERT INTO RequirementSets SELECT 'WINGS_U_SET_'||b,'REQUIREMENTSET_TEST_ALL' FROM WingsUPower;
+INSERT INTO RequirementSetRequirements SELECT 'WINGS_U_SET_'||b,'WINGS_U_HAS_'||b FROM WingsUPower;
+INSERT INTO Modifiers(ModifierId,ModifierType,SubjectRequirementSetId)
+ SELECT 'WINGS_U_LOAD_'||b,'WINGS_U_CITIES_REQUIRE_POWER','WINGS_U_SET_'||b FROM WingsUPower;
+INSERT INTO ModifierArguments(ModifierId,Name,Value) SELECT 'WINGS_U_LOAD_'||b,'Amount',n FROM WingsUPower;
+INSERT INTO TraitModifiers SELECT 'TRAIT_WINGS_U','WINGS_U_LOAD_'||b FROM WingsUPower;
+DROP TABLE WingsUPower;
+INSERT INTO Types(Type,Kind) VALUES ('NAMED_OCEAN_WINGS_GREAT_LAKES','KIND_NAMED_OCEAN');
+-- Deliver the Food and Gold from out-of-border fishing stations to their home city.
+CREATE TEMP TABLE WingsUHaul(n INTEGER PRIMARY KEY);
+INSERT INTO WingsUHaul VALUES (1),(2),(4),(8),(16),(32),(64),(128),(256);
+INSERT INTO Types(Type,Kind) SELECT 'BUILDING_WINGS_U_HAUL_'||n,'KIND_BUILDING' FROM WingsUHaul;
+INSERT INTO Buildings(BuildingType,Name,PrereqDistrict,Cost,InternalOnly,MustPurchase)
+ SELECT 'BUILDING_WINGS_U_HAUL_'||n,'LOC_WINGS_U_HAUL_NAME','DISTRICT_CITY_CENTER',1,1,1 FROM WingsUHaul;
+INSERT INTO Building_YieldChanges SELECT 'BUILDING_WINGS_U_HAUL_'||n,'YIELD_FOOD',n FROM WingsUHaul
+ UNION ALL SELECT 'BUILDING_WINGS_U_HAUL_'||n,'YIELD_GOLD',n FROM WingsUHaul;
+DROP TABLE WingsUHaul;
+
+UPDATE Projects SET UnlocksFromEffect=1,PrereqDistrict='DISTRICT_CITY_CENTER' WHERE ProjectType='PROJECT_WINGS_PROCESS_SEALIFE';
+INSERT INTO Projects_XP1(ProjectType,UnlocksFromEffect) VALUES ('PROJECT_WINGS_PROCESS_SEALIFE',1);
+INSERT INTO Projects_XP2(ProjectType,UnlocksFromEffect,RequiredBuilding)
+ VALUES ('PROJECT_WINGS_PROCESS_SEALIFE',1,'BUILDING_WINGS_SEALIFE_WORKS');
+INSERT INTO Modifiers(ModifierId,ModifierType) VALUES ('WINGS_U_ALLOW_PROCESS_SEALIFE','MODIFIER_WINGS_GH_ALLOW_PROJECT');
+INSERT INTO ModifierArguments(ModifierId,Name,Value) VALUES ('WINGS_U_ALLOW_PROCESS_SEALIFE','ProjectType','PROJECT_WINGS_PROCESS_SEALIFE');
+INSERT INTO TraitModifiers VALUES ('TRAIT_WINGS_U','WINGS_U_ALLOW_PROCESS_SEALIFE');
+-- Fishermen can reach whaling grounds beyond the continental shelf from their first voyage.
+INSERT INTO TypeTags VALUES ('UNIT_WINGS_GREAT_WHALE','CLASS_WINGS_HIGH_SEAS');
+INSERT INTO Modifiers(ModifierId,ModifierType) VALUES ('WINGS_U_CROSS_OCEAN','MODIFIER_PLAYER_UNIT_ADJUST_VALID_TERRAIN');
+INSERT INTO ModifierArguments(ModifierId,Name,Value)
+ VALUES ('WINGS_U_CROSS_OCEAN','TerrainType','TERRAIN_OCEAN'),('WINGS_U_CROSS_OCEAN','Valid',1);
+INSERT INTO UnitAbilityModifiers VALUES ('ABILITY_WINGS_HIGH_SEAS','WINGS_U_CROSS_OCEAN');

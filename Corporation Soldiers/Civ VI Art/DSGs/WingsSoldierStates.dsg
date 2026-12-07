@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetObjects..DSGInstance>
+  <m_CookParams>
+    <m_Values />
+  </m_CookParams>
+  <m_AnimationSlots>
+    <Element text="IDLE_A" />
+    <Element text="RUN_A" />
+    <Element text="ATTACK_A" />
+  </m_AnimationSlots>
+  <m_TimelineSlots />
+  <m_ClassName text="Unit" />
+  <m_DataFiles>
+    <Element>
+      <m_ID text="DSG" />
+      <m_RelativePath text="WingsSoldierStates.dsgxml" />
+    </Element>
+  </m_DataFiles>
+  <m_Name text="WingsSoldierStates" />
+  <m_Description text="" />
+  <m_Tags />
+</AssetObjects..DSGInstance>

@@ -1,0 +1,589 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetObjects..ArtDefSet>
+  <m_Version>
+    <major>4</major>
+    <minor>0</minor>
+    <build>541</build>
+    <revision>196</revision>
+  </m_Version>
+  <m_TemplateName text="Units" />
+  <m_RootCollections>
+    <Element>
+      <m_CollectionName text="UnitAttachmentBins" />
+      <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+      <Element>
+        <m_Fields>
+          <m_Values />
+        </m_Fields>
+        <m_ChildCollections>
+          <Element>
+            <m_CollectionName text="Groups" />
+            <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+            <Element>
+              <m_Fields>
+                <m_Values />
+              </m_Fields>
+              <m_ChildCollections>
+                <Element>
+                  <m_CollectionName text="Cultures" />
+                  <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                  <Element>
+                    <m_Fields>
+                      <m_Values>
+                        <Element class="AssetObjects..ArtDefReferenceValue">
+                          <m_ElementName text="CV_Any" />
+                          <m_RootCollectionName text="UnitTintTypes" />
+                          <m_ArtDefPath text="Units.artdef" />
+                          <m_CollectionIsLocked>true</m_CollectionIsLocked>
+                          <m_TemplateName text="Units" />
+                          <m_ParamName text="Tint" />
+                        </Element>
+                      </m_Values>
+                    </m_Fields>
+                    <m_ChildCollections>
+                      <Element>
+                        <m_CollectionName text="Assets" />
+                        <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                        <Element>
+                          <m_Fields>
+                            <m_Values>
+                              <Element class="AssetObjects..BLPEntryValue">
+                                <m_EntryName text="WingsHeishouMao" />
+                                <m_XLPClass text="Unit" />
+                                <m_XLPPath text="WingsSoldiers.xlp" />
+                                <m_BLPPackage text="units/wingssoldiers" />
+                                <m_LibraryName text="Unit" />
+                                <m_ParamName text="Asset" />
+                              </Element>
+                              <Element class="AssetObjects..FloatValue">
+                                <m_fValue>1.000000</m_fValue>
+                                <m_ParamName text="Scale" />
+                              </Element>
+                            </m_Values>
+                          </m_Fields>
+                          <m_ChildCollections />
+                          <m_Name text="WingsHeishouMao" />
+                          <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                        </Element>
+                      </Element>
+                    </m_ChildCollections>
+                    <m_Name text="Any" />
+                    <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                  </Element>
+                </Element>
+              </m_ChildCollections>
+              <m_Name text="WingsHeishouMao" />
+              <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+            </Element>
+            <Element>
+              <m_Fields>
+                <m_Values />
+              </m_Fields>
+              <m_ChildCollections>
+                <Element>
+                  <m_CollectionName text="Cultures" />
+                  <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                  <Element>
+                    <m_Fields>
+                      <m_Values>
+                        <Element class="AssetObjects..ArtDefReferenceValue">
+                          <m_ElementName text="CV_Any" />
+                          <m_RootCollectionName text="UnitTintTypes" />
+                          <m_ArtDefPath text="Units.artdef" />
+                          <m_CollectionIsLocked>true</m_CollectionIsLocked>
+                          <m_TemplateName text="Units" />
+                          <m_ParamName text="Tint" />
+                        </Element>
+                      </m_Values>
+                    </m_Fields>
+                    <m_ChildCollections>
+                      <Element>
+                        <m_CollectionName text="Assets" />
+                        <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                        <Element>
+                          <m_Fields>
+                            <m_Values>
+                              <Element class="AssetObjects..BLPEntryValue">
+                                <m_EntryName text="WingsHeishouSi" />
+                                <m_XLPClass text="Unit" />
+                                <m_XLPPath text="WingsSoldiers.xlp" />
+                                <m_BLPPackage text="units/wingssoldiers" />
+                                <m_LibraryName text="Unit" />
+                                <m_ParamName text="Asset" />
+                              </Element>
+                              <Element class="AssetObjects..FloatValue">
+                                <m_fValue>1.000000</m_fValue>
+                                <m_ParamName text="Scale" />
+                              </Element>
+                            </m_Values>
+                          </m_Fields>
+                          <m_ChildCollections />
+                          <m_Name text="WingsHeishouSi" />
+                          <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                        </Element>
+                      </Element>
+                    </m_ChildCollections>
+                    <m_Name text="Any" />
+                    <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                  </Element>
+                </Element>
+              </m_ChildCollections>
+              <m_Name text="WingsHeishouSi" />
+              <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+            </Element>
+            <Element>
+              <m_Fields>
+                <m_Values />
+              </m_Fields>
+              <m_ChildCollections>
+                <Element>
+                  <m_CollectionName text="Cultures" />
+                  <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                  <Element>
+                    <m_Fields>
+                      <m_Values>
+                        <Element class="AssetObjects..ArtDefReferenceValue">
+                          <m_ElementName text="CV_Any" />
+                          <m_RootCollectionName text="UnitTintTypes" />
+                          <m_ArtDefPath text="Units.artdef" />
+                          <m_CollectionIsLocked>true</m_CollectionIsLocked>
+                          <m_TemplateName text="Units" />
+                          <m_ParamName text="Tint" />
+                        </Element>
+                      </m_Values>
+                    </m_Fields>
+                    <m_ChildCollections>
+                      <Element>
+                        <m_CollectionName text="Assets" />
+                        <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                        <Element>
+                          <m_Fields>
+                            <m_Values>
+                              <Element class="AssetObjects..BLPEntryValue">
+                                <m_EntryName text="WingsHeishouWu" />
+                                <m_XLPClass text="Unit" />
+                                <m_XLPPath text="WingsSoldiers.xlp" />
+                                <m_BLPPackage text="units/wingssoldiers" />
+                                <m_LibraryName text="Unit" />
+                                <m_ParamName text="Asset" />
+                              </Element>
+                              <Element class="AssetObjects..FloatValue">
+                                <m_fValue>1.000000</m_fValue>
+                                <m_ParamName text="Scale" />
+                              </Element>
+                            </m_Values>
+                          </m_Fields>
+                          <m_ChildCollections />
+                          <m_Name text="WingsHeishouWu" />
+                          <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                        </Element>
+                      </Element>
+                    </m_ChildCollections>
+                    <m_Name text="Any" />
+                    <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                  </Element>
+                </Element>
+              </m_ChildCollections>
+              <m_Name text="WingsHeishouWu" />
+              <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+            </Element>
+            <Element>
+              <m_Fields>
+                <m_Values />
+              </m_Fields>
+              <m_ChildCollections>
+                <Element>
+                  <m_CollectionName text="Cultures" />
+                  <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                  <Element>
+                    <m_Fields>
+                      <m_Values>
+                        <Element class="AssetObjects..ArtDefReferenceValue">
+                          <m_ElementName text="CV_Any" />
+                          <m_RootCollectionName text="UnitTintTypes" />
+                          <m_ArtDefPath text="Units.artdef" />
+                          <m_CollectionIsLocked>true</m_CollectionIsLocked>
+                          <m_TemplateName text="Units" />
+                          <m_ParamName text="Tint" />
+                        </Element>
+                      </m_Values>
+                    </m_Fields>
+                    <m_ChildCollections>
+                      <Element>
+                        <m_CollectionName text="Assets" />
+                        <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                        <Element>
+                          <m_Fields>
+                            <m_Values>
+                              <Element class="AssetObjects..BLPEntryValue">
+                                <m_EntryName text="WingsHeishouYou" />
+                                <m_XLPClass text="Unit" />
+                                <m_XLPPath text="WingsSoldiers.xlp" />
+                                <m_BLPPackage text="units/wingssoldiers" />
+                                <m_LibraryName text="Unit" />
+                                <m_ParamName text="Asset" />
+                              </Element>
+                              <Element class="AssetObjects..FloatValue">
+                                <m_fValue>1.000000</m_fValue>
+                                <m_ParamName text="Scale" />
+                              </Element>
+                            </m_Values>
+                          </m_Fields>
+                          <m_ChildCollections />
+                          <m_Name text="WingsHeishouYou" />
+                          <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                        </Element>
+                      </Element>
+                    </m_ChildCollections>
+                    <m_Name text="Any" />
+                    <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                  </Element>
+                </Element>
+              </m_ChildCollections>
+              <m_Name text="WingsHeishouYou" />
+              <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+            </Element>
+            <Element>
+              <m_Fields>
+                <m_Values />
+              </m_Fields>
+              <m_ChildCollections>
+                <Element>
+                  <m_CollectionName text="Cultures" />
+                  <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                  <Element>
+                    <m_Fields>
+                      <m_Values>
+                        <Element class="AssetObjects..ArtDefReferenceValue">
+                          <m_ElementName text="CV_Any" />
+                          <m_RootCollectionName text="UnitTintTypes" />
+                          <m_ArtDefPath text="Units.artdef" />
+                          <m_CollectionIsLocked>true</m_CollectionIsLocked>
+                          <m_TemplateName text="Units" />
+                          <m_ParamName text="Tint" />
+                        </Element>
+                      </m_Values>
+                    </m_Fields>
+                    <m_ChildCollections>
+                      <Element>
+                        <m_CollectionName text="Assets" />
+                        <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                        <Element>
+                          <m_Fields>
+                            <m_Values>
+                              <Element class="AssetObjects..BLPEntryValue">
+                                <m_EntryName text="WingsHeishouWei" />
+                                <m_XLPClass text="Unit" />
+                                <m_XLPPath text="WingsSoldiers.xlp" />
+                                <m_BLPPackage text="units/wingssoldiers" />
+                                <m_LibraryName text="Unit" />
+                                <m_ParamName text="Asset" />
+                              </Element>
+                              <Element class="AssetObjects..FloatValue">
+                                <m_fValue>1.000000</m_fValue>
+                                <m_ParamName text="Scale" />
+                              </Element>
+                            </m_Values>
+                          </m_Fields>
+                          <m_ChildCollections />
+                          <m_Name text="WingsHeishouWei" />
+                          <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                        </Element>
+                      </Element>
+                    </m_ChildCollections>
+                    <m_Name text="Any" />
+                    <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                  </Element>
+                </Element>
+              </m_ChildCollections>
+              <m_Name text="WingsHeishouWei" />
+              <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+            </Element>
+            <Element>
+              <m_Fields>
+                <m_Values />
+              </m_Fields>
+              <m_ChildCollections>
+                <Element>
+                  <m_CollectionName text="Cultures" />
+                  <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                  <Element>
+                    <m_Fields>
+                      <m_Values>
+                        <Element class="AssetObjects..ArtDefReferenceValue">
+                          <m_ElementName text="CV_Any" />
+                          <m_RootCollectionName text="UnitTintTypes" />
+                          <m_ArtDefPath text="Units.artdef" />
+                          <m_CollectionIsLocked>true</m_CollectionIsLocked>
+                          <m_TemplateName text="Units" />
+                          <m_ParamName text="Tint" />
+                        </Element>
+                      </m_Values>
+                    </m_Fields>
+                    <m_ChildCollections>
+                      <Element>
+                        <m_CollectionName text="Assets" />
+                        <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                        <Element>
+                          <m_Fields>
+                            <m_Values>
+                              <Element class="AssetObjects..BLPEntryValue">
+                                <m_EntryName text="WingsRCorpRabbit" />
+                                <m_XLPClass text="Unit" />
+                                <m_XLPPath text="WingsSoldiers.xlp" />
+                                <m_BLPPackage text="units/wingssoldiers" />
+                                <m_LibraryName text="Unit" />
+                                <m_ParamName text="Asset" />
+                              </Element>
+                              <Element class="AssetObjects..FloatValue">
+                                <m_fValue>1.000000</m_fValue>
+                                <m_ParamName text="Scale" />
+                              </Element>
+                            </m_Values>
+                          </m_Fields>
+                          <m_ChildCollections />
+                          <m_Name text="WingsRCorpRabbit" />
+                          <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                        </Element>
+                      </Element>
+                    </m_ChildCollections>
+                    <m_Name text="Any" />
+                    <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                  </Element>
+                </Element>
+              </m_ChildCollections>
+              <m_Name text="WingsRCorpRabbit" />
+              <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+            </Element>
+            <Element>
+              <m_Fields>
+                <m_Values />
+              </m_Fields>
+              <m_ChildCollections>
+                <Element>
+                  <m_CollectionName text="Cultures" />
+                  <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                  <Element>
+                    <m_Fields>
+                      <m_Values>
+                        <Element class="AssetObjects..ArtDefReferenceValue">
+                          <m_ElementName text="CV_Any" />
+                          <m_RootCollectionName text="UnitTintTypes" />
+                          <m_ArtDefPath text="Units.artdef" />
+                          <m_CollectionIsLocked>true</m_CollectionIsLocked>
+                          <m_TemplateName text="Units" />
+                          <m_ParamName text="Tint" />
+                        </Element>
+                      </m_Values>
+                    </m_Fields>
+                    <m_ChildCollections>
+                      <Element>
+                        <m_CollectionName text="Assets" />
+                        <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                        <Element>
+                          <m_Fields>
+                            <m_Values>
+                              <Element class="AssetObjects..BLPEntryValue">
+                                <m_EntryName text="WingsKCorpExcisionStaff" />
+                                <m_XLPClass text="Unit" />
+                                <m_XLPPath text="WingsSoldiers.xlp" />
+                                <m_BLPPackage text="units/wingssoldiers" />
+                                <m_LibraryName text="Unit" />
+                                <m_ParamName text="Asset" />
+                              </Element>
+                              <Element class="AssetObjects..FloatValue">
+                                <m_fValue>1.000000</m_fValue>
+                                <m_ParamName text="Scale" />
+                              </Element>
+                            </m_Values>
+                          </m_Fields>
+                          <m_ChildCollections />
+                          <m_Name text="WingsKCorpExcisionStaff" />
+                          <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                        </Element>
+                      </Element>
+                    </m_ChildCollections>
+                    <m_Name text="Any" />
+                    <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                  </Element>
+                </Element>
+              </m_ChildCollections>
+              <m_Name text="WingsKCorpExcisionStaff" />
+              <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+            </Element>
+            <Element>
+              <m_Fields>
+                <m_Values />
+              </m_Fields>
+              <m_ChildCollections>
+                <Element>
+                  <m_CollectionName text="Cultures" />
+                  <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                  <Element>
+                    <m_Fields>
+                      <m_Values>
+                        <Element class="AssetObjects..ArtDefReferenceValue">
+                          <m_ElementName text="CV_Any" />
+                          <m_RootCollectionName text="UnitTintTypes" />
+                          <m_ArtDefPath text="Units.artdef" />
+                          <m_CollectionIsLocked>true</m_CollectionIsLocked>
+                          <m_TemplateName text="Units" />
+                          <m_ParamName text="Tint" />
+                        </Element>
+                      </m_Values>
+                    </m_Fields>
+                    <m_ChildCollections>
+                      <Element>
+                        <m_CollectionName text="Assets" />
+                        <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                        <Element>
+                          <m_Fields>
+                            <m_Values>
+                              <Element class="AssetObjects..BLPEntryValue">
+                                <m_EntryName text="WingsNCorpInquisitor" />
+                                <m_XLPClass text="Unit" />
+                                <m_XLPPath text="WingsSoldiers.xlp" />
+                                <m_BLPPackage text="units/wingssoldiers" />
+                                <m_LibraryName text="Unit" />
+                                <m_ParamName text="Asset" />
+                              </Element>
+                              <Element class="AssetObjects..FloatValue">
+                                <m_fValue>1.000000</m_fValue>
+                                <m_ParamName text="Scale" />
+                              </Element>
+                            </m_Values>
+                          </m_Fields>
+                          <m_ChildCollections />
+                          <m_Name text="WingsNCorpInquisitor" />
+                          <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                        </Element>
+                      </Element>
+                    </m_ChildCollections>
+                    <m_Name text="Any" />
+                    <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                  </Element>
+                </Element>
+              </m_ChildCollections>
+              <m_Name text="WingsNCorpInquisitor" />
+              <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+            </Element>
+            <Element>
+              <m_Fields>
+                <m_Values />
+              </m_Fields>
+              <m_ChildCollections>
+                <Element>
+                  <m_CollectionName text="Cultures" />
+                  <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                  <Element>
+                    <m_Fields>
+                      <m_Values>
+                        <Element class="AssetObjects..ArtDefReferenceValue">
+                          <m_ElementName text="CV_Any" />
+                          <m_RootCollectionName text="UnitTintTypes" />
+                          <m_ArtDefPath text="Units.artdef" />
+                          <m_CollectionIsLocked>true</m_CollectionIsLocked>
+                          <m_TemplateName text="Units" />
+                          <m_ParamName text="Tint" />
+                        </Element>
+                      </m_Values>
+                    </m_Fields>
+                    <m_ChildCollections>
+                      <Element>
+                        <m_CollectionName text="Assets" />
+                        <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                        <Element>
+                          <m_Fields>
+                            <m_Values>
+                              <Element class="AssetObjects..BLPEntryValue">
+                                <m_EntryName text="WingsGreatWhale" />
+                                <m_XLPClass text="Unit" />
+                                <m_XLPPath text="WingsWhale.xlp" />
+                                <m_BLPPackage text="units/wingswhale" />
+                                <m_LibraryName text="Unit" />
+                                <m_ParamName text="Asset" />
+                              </Element>
+                              <Element class="AssetObjects..FloatValue">
+                                <m_fValue>1.000000</m_fValue>
+                                <m_ParamName text="Scale" />
+                              </Element>
+                            </m_Values>
+                          </m_Fields>
+                          <m_ChildCollections />
+                          <m_Name text="WingsGreatWhale" />
+                          <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                        </Element>
+                      </Element>
+                    </m_ChildCollections>
+                    <m_Name text="Any" />
+                    <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                  </Element>
+                </Element>
+              </m_ChildCollections>
+              <m_Name text="WingsGreatWhale" />
+              <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+            </Element>
+            <Element>
+              <m_Fields>
+                <m_Values />
+              </m_Fields>
+              <m_ChildCollections>
+                <Element>
+                  <m_CollectionName text="Cultures" />
+                  <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                  <Element>
+                    <m_Fields>
+                      <m_Values>
+                        <Element class="AssetObjects..ArtDefReferenceValue">
+                          <m_ElementName text="CV_Any" />
+                          <m_RootCollectionName text="UnitTintTypes" />
+                          <m_ArtDefPath text="Units.artdef" />
+                          <m_CollectionIsLocked>true</m_CollectionIsLocked>
+                          <m_TemplateName text="Units" />
+                          <m_ParamName text="Tint" />
+                        </Element>
+                      </m_Values>
+                    </m_Fields>
+                    <m_ChildCollections>
+                      <Element>
+                        <m_CollectionName text="Assets" />
+                        <m_ReplaceMergedCollectionElements>false</m_ReplaceMergedCollectionElements>
+                        <Element>
+                          <m_Fields>
+                            <m_Values>
+                              <Element class="AssetObjects..BLPEntryValue">
+                                <m_EntryName text="WingsDujeongBrigandine" />
+                                <m_XLPClass text="Unit" />
+                                <m_XLPPath text="WingsBrigandine.xlp" />
+                                <m_BLPPackage text="units/wingsbrigandine" />
+                                <m_LibraryName text="Unit" />
+                                <m_ParamName text="Asset" />
+                              </Element>
+                              <Element class="AssetObjects..FloatValue">
+                                <m_fValue>1.000000</m_fValue>
+                                <m_ParamName text="Scale" />
+                              </Element>
+                            </m_Values>
+                          </m_Fields>
+                          <m_ChildCollections />
+                          <m_Name text="WingsDujeongBrigandine" />
+                          <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                        </Element>
+                      </Element>
+                    </m_ChildCollections>
+                    <m_Name text="Any" />
+                    <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+                  </Element>
+                </Element>
+              </m_ChildCollections>
+              <m_Name text="WingsDujeongBrigandine" />
+              <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+            </Element>
+          </Element>
+        </m_ChildCollections>
+        <m_Name text="WingsSoldiers" />
+        <m_AppendMergedParameterCollections>false</m_AppendMergedParameterCollections>
+      </Element>
+    </Element>
+  </m_RootCollections>
+</AssetObjects..ArtDefSet>

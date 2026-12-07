@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetObjects..AnimationInstance>
+  <m_CookParams>
+    <m_Values />
+  </m_CookParams>
+  <m_Version>
+    <major>1</major>
+    <minor>0</minor>
+    <build>0</build>
+    <revision>0</revision>
+  </m_Version>
+  <m_fDuration>1.33333337</m_fDuration>
+  <m_SourceFilePath text="" />
+  <m_SourceObjectName text="Idle" />
+  <m_ClassName text="Unit" />
+  <m_DataFiles>
+    <Element>
+      <m_ID text="GR2" />
+      <m_RelativePath text="WingsHeishouSiIdle.fgx" />
+    </Element>
+  </m_DataFiles>
+  <m_Name text="WingsHeishouSiIdle" />
+  <m_Description text="" />
+  <m_Tags>
+    <Element text="Unit" />
+  </m_Tags>
+</AssetObjects..AnimationInstance>

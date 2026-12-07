@@ -1,0 +1,84 @@
+<Context Name="WingsOperations">
+  <Instance Name="WingsRow">
+    <GridButton ID="Root" Size="480,34" Style="RoundedButton">
+      <Label ID="Caption" Anchor="L,C" Offset="10,0" WrapWidth="453" Style="FontNormal16"/>
+    </GridButton>
+  </Instance>
+  <Instance Name="WingsOperationRow">
+    <Container ID="Root" Size="480,34">
+      <Box ID="SectionRule" Anchor="L,C" Size="3,17" Hidden="1" ConsumeMouse="0" Color="105,166,162,255"/>
+      <GridButton ID="Hit" Anchor="C,C" Size="parent,parent" Style="RoundedButton"/>
+      <Image ID="ProductIcon" Anchor="L,C" Offset="8,0" Size="32,32" Hidden="1" ConsumeMouse="0"/>
+      <Label ID="Caption" Anchor="L,T" Offset="10,0" WrapWidth="453" Style="FontNormal16" ConsumeMouse="0"/>
+      <Label ID="Subtitle" Anchor="L,T" Offset="48,25" WrapWidth="415" Style="FontNormal14" Color="190,207,211,255" Hidden="1" ConsumeMouse="0"/>
+      <Label ID="Quantity" Anchor="R,C" Offset="12,0" Style="FontNormal16" ConsumeMouse="0"/>
+    </Container>
+  </Instance>
+  <Instance Name="WingsBulletBadge">
+    <Box ID="Root" Anchor="L,C" Offset="0,10" Size="19,19" Color="18,55,47,255" ConsumeMouse="0">
+      <Image Anchor="C,C" Size="18,18" Icon="ICON_RESOURCE_WINGS_HP_BULLETS" IconSize="22" ConsumeMouse="0"/>
+    </Box>
+  </Instance>
+  <Container ID="BulletAction" Size="48,53" Hidden="1">
+    <Button ID="BulletButton" Anchor="C,T" Size="44,53" Texture="UnitPanel_ActionButton">
+      <Image Anchor="C,T" Offset="0,2" Size="32,32" Icon="ICON_RESOURCE_WINGS_HP_BULLETS" IconSize="32" ConsumeMouse="0"/>
+      <Label ID="BulletStatus" Anchor="C,B" Offset="0,4" Style="FontNormal12" ConsumeMouse="0"/>
+    </Button>
+  </Container>
+  <Container ID="MemoryAction" Size="44,53" Hidden="1">
+    <Button ID="MemoryButton" Anchor="L,T" Size="44,53" Texture="UnitPanel_ActionButton">
+      <Image ID="MemoryIcon" Anchor="C,C" Offset="0,-2" Size="38,38" Icon="ICON_RESOURCE_WINGS_TRAINING" IconSize="38"/>
+    </Button>
+    <Grid ID="MemoryMenu" Anchor="R,T" AnchorSide="I,O" Size="224,106" Style="WindowFrameHUD" Hidden="1" ConsumeMouse="1">
+      <Label Anchor="C,T" Offset="0,6" String="LOC_WINGS_MEMORY_USE" Style="FontNormal16"/>
+      <GridButton ID="MemoryAttack" Anchor="C,T" Offset="0,31" Size="212,31" Style="RoundedButton" String="LOC_WINGS_MEMORY_ATTACK" ToolTip="LOC_ABILITY_WINGS_TRAINING_DESCRIPTION"/>
+      <GridButton ID="MemoryDrill" Anchor="C,T" Offset="0,66" Size="212,31" Style="RoundedButton" String="LOC_WINGS_MEMORY_XP" ToolTip="LOC_WINGS_KN_DRILL"/>
+    </Grid>
+  </Container>
+  <Container ID="CityFuelAction" Size="44,53" Hidden="1">
+    <Button ID="CityFuelButton" Anchor="C,C" Size="44,53" Texture="UnitPanel_ActionButton" ToolTip="LOC_WINGS_CITY_FUEL_HELP">
+      <Image Anchor="C,T" Offset="0,2" Size="32,32" Icon="ICON_RESOURCE_WINGS_WHALE_OIL" IconSize="32" ConsumeMouse="0"/>
+      <Label Anchor="C,B" Offset="0,4" Style="FontNormal12" String="LOC_WINGS_CITY_FUEL_SHORT" ConsumeMouse="0"/>
+    </Button>
+  </Container>
+  <Container ID="OperationsHUD" Size="parent,parent" ConsumeMouse="0">
+  <GridButton ID="Open" Anchor="L,B" Offset="14,202" Size="150,32" Style="RoundedButton" String="Products &amp; Orders" ToolTip="Use Singularity products, manage imports and issue Wing orders"/>
+  <GridButton ID="CityFuelFallback" Anchor="L,B" Offset="14,238" Size="150,32" Style="RoundedButton" String="LOC_WINGS_CITY_FUEL" ToolTip="LOC_WINGS_CITY_FUEL_HELP" Hidden="1"/>
+  <Box ID="Sheet" Anchor="C,C" Offset="0,0" Size="530,520" Color="16,30,42,250" Hidden="1" ConsumeMouse="1">
+    <Grid Anchor="C,C" Size="parent+4,parent+4" Style="WindowFrameTopOnly"/>
+    <Box ID="DeskAccent" Anchor="L,T" Size="5,parent" Color="90,143,149,255"/>
+    <Image ID="DeskSeal" Anchor="L,T" Offset="18,10" Size="44,44" ConsumeMouse="0"/>
+    <Label ID="DeskTitle" Anchor="L,T" Offset="72,10" String="Corporate Operations" Style="FontFlair20"/>
+    <Label ID="DeskSub" Anchor="L,T" Offset="73,35" Style="FontNormal14"/>
+    <Button ID="Close" Anchor="R,T" Offset="0,0" Size="44,44" Texture="Controls_CloseLarge"/>
+    <GridButton ID="ProductsTab" Anchor="L,T" Offset="16,63" Size="116,29" Style="RoundedButton" String="Products"/>
+    <GridButton ID="OrdersTab" Anchor="L,T" Offset="138,63" Size="116,29" Style="RoundedButton" String="Wing orders"/>
+    <GridButton ID="CitiesTab" Anchor="L,T" Offset="260,63" Size="116,29" Style="RoundedButton" String="Nests"/>
+    <GridButton ID="ContractsTab" Anchor="L,T" Offset="382,63" Size="122,29" Style="RoundedButton" String="Contracts"/>
+    <Container ID="ProductNav" Anchor="L,T" Offset="16,98" Size="493,31" Hidden="1">
+      <GridButton ID="InventoryBack" Anchor="L,C" Size="117,28" Style="ButtonLightWeight" String="‹  Inventory"/>
+      <GridButton ID="UseProduct" Anchor="L,C" Offset="133,0" Size="93,28" Style="RoundedButton" String="Use"/>
+      <GridButton ID="TradeProduct" Anchor="L,C" Offset="234,0" Size="93,28" Style="RoundedButton" String="Trade"/>
+      <GridButton ID="GuideProduct" Anchor="L,C" Offset="335,0" Size="148,28" Style="RoundedButton" String="How it works"/>
+    </Container>
+    <Label ID="Selection" Anchor="L,T" Offset="18,99" Style="FontNormal16" WrapWidth="485"/>
+    <ScrollPanel ID="Scroll" Anchor="L,T" Offset="16,129" Size="503,373" Vertical="1" AutoScrollBar="1">
+      <Stack ID="Rows" Anchor="L,T" StackGrowth="Bottom" StackPadding="3"/>
+      <ScrollBar Anchor="R,C" Size="11,parent" AnchorSide="I,I" Style="ScrollVerticalBarAlt"/>
+    </ScrollPanel>
+  </Box>
+  </Container>
+  <GridButton ID="StationDeals" Size="180,32" Hidden="1" Style="ButtonLightWeight" String="WARP station contracts"/>
+  <GridButton ID="LeaseDeals" Size="180,32" Hidden="1" Style="ButtonLightWeight" String="R Corp unit leases"/>
+  <Box ID="DealSheet" Anchor="C,C" Size="524,390" Hidden="1" Color="16,30,42,255" ConsumeMouse="1">
+    <Grid Anchor="C,C" Size="parent+4,parent+4" Style="WindowFrameTopOnly"/>
+    <Label ID="DealHeading" Anchor="L,T" Offset="16,14" Style="FontFlair20" String="WARP station contracts"/>
+    <Button ID="CloseDeals" Anchor="R,T" Size="44,44" Texture="Controls_CloseLarge"/>
+    <Label ID="DealHelp" Anchor="L,T" Offset="17,50" Style="FontNormal16" WrapWidth="490" String="Both parties approve the site. W Corp supplies the station kit."/>
+    <ScrollPanel ID="DealScroll" Anchor="L,T" Offset="16,100" Size="499,278" Vertical="1" AutoScrollBar="1">
+      <Stack ID="DealRows" Anchor="L,T" StackGrowth="Bottom" StackPadding="3"/>
+      <ScrollBar Anchor="R,C" Size="11,parent" AnchorSide="I,I" Style="ScrollVerticalBarAlt"/>
+    </ScrollPanel>
+  </Box>
+</Context>
+

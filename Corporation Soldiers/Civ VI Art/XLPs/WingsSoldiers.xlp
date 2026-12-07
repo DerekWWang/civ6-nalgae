@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetObjects..XLP>
+  <m_Version>
+    <major>4</major>
+    <minor>0</minor>
+    <build>410</build>
+    <revision>536</revision>
+  </m_Version>
+  <m_ClassName text="Unit" />
+  <m_PackageName text="units/wingssoldiers" />
+  <m_Entries>
+    <Element>
+      <m_EntryID text="WingsHeishouMao" />
+      <m_ObjectName text="WingsHeishouMao" />
+    </Element>
+    <Element>
+      <m_EntryID text="WingsHeishouSi" />
+      <m_ObjectName text="WingsHeishouSi" />
+    </Element>
+    <Element>
+      <m_EntryID text="WingsHeishouWei" />
+      <m_ObjectName text="WingsHeishouWei" />
+    </Element>
+    <Element>
+      <m_EntryID text="WingsHeishouWu" />
+      <m_ObjectName text="WingsHeishouWu" />
+    </Element>
+    <Element>
+      <m_EntryID text="WingsHeishouYou" />
+      <m_ObjectName text="WingsHeishouYou" />
+    </Element>
+    <Element>
+      <m_EntryID text="WingsKCorpExcisionStaff" />
+      <m_ObjectName text="WingsKCorpExcisionStaff" />
+    </Element>
+    <Element>
+      <m_EntryID text="WingsNCorpInquisitor" />
+      <m_ObjectName text="WingsNCorpInquisitor" />
+    </Element>
+    <Element>
+      <m_EntryID text="WingsRCorpRabbit" />
+      <m_ObjectName text="WingsRCorpRabbit" />
+    </Element>
+  </m_Entries>
+  <m_AllowedPlatforms>
+    <Element>WINDOWS</Element>
+    <Element>LINUX</Element>
+    <Element>MACOS</Element>
+    <Element>IOS</Element>
+  </m_AllowedPlatforms>
+</AssetObjects..XLP>

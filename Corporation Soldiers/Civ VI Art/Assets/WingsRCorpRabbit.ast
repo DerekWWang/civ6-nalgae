@@ -1,0 +1,277 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetObjects..AssetInstance>
+  <m_BehaviorData>
+    <m_behaviorDataSets>
+      <m_animationBindings>
+        <m_Bindings>
+          <Element>
+            <m_SlotName text="ATTACK_A" />
+            <m_AnimationName text="WingsRCorpRabbitPulseBurst" />
+          </Element>
+          <Element>
+            <m_SlotName text="IDLE_A" />
+            <m_AnimationName text="WingsRCorpRabbitIdle" />
+          </Element>
+          <Element>
+            <m_SlotName text="RUN_A" />
+            <m_AnimationName text="WingsRCorpRabbitAdvance" />
+          </Element>
+          </m_Bindings>
+      </m_animationBindings>
+      <m_timelineBindings>
+        <m_Bindings />
+      </m_timelineBindings>
+      <m_timelines>
+        <m_Timelines />
+      </m_timelines>
+      <m_attachmentPoints>
+        <m_Points />
+      </m_attachmentPoints>
+      <m_stateSet />
+    </m_behaviorDataSets>
+    <m_behaviorInstances />
+    <m_dsgName text="WingsSoldierStates" />
+    <m_referenceGeometryNames />
+  </m_BehaviorData>
+  <m_GeometrySet>
+    <m_ModelInstances>
+      <Element>
+        <m_Name text="R Corp Rabbit Rig" />
+        <m_GeoName text="WingsRCorpRabbit" />
+        <m_GroupStates>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsRCorpRabbitMat0" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Obsidian lacquer" />
+            <m_MeshName text="R Corp Rabbit" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsRCorpRabbitMat1" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Gunmetal bevel" />
+            <m_MeshName text="R Corp Rabbit" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsRCorpRabbitMat2" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Honed steel" />
+            <m_MeshName text="R Corp Rabbit" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsRCorpRabbitMat3" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Shadow leather" />
+            <m_MeshName text="R Corp Rabbit" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsRCorpRabbitMat4" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Heavy twill" />
+            <m_MeshName text="R Corp Rabbit" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsRCorpRabbitMat5" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Harness leather" />
+            <m_MeshName text="R Corp Rabbit" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsRCorpRabbitMat6" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Antique brass" />
+            <m_MeshName text="R Corp Rabbit" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsRCorpRabbitMat7" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Branch embroidery | Rabbit" />
+            <m_MeshName text="R Corp Rabbit" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsRCorpRabbitMat8" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Branch color" />
+            <m_MeshName text="R Corp Rabbit" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsRCorpRabbitMat9" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Accent shadow" />
+            <m_MeshName text="R Corp Rabbit" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsRCorpRabbitMat10" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Signal lens" />
+            <m_MeshName text="R Corp Rabbit" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsRCorpRabbitMat11" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Shroud" />
+            <m_MeshName text="R Corp Rabbit" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsRCorpRabbitMat12" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Campaign linen" />
+            <m_MeshName text="R Corp Rabbit" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsRCorpRabbitMat13" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Rawhide binding" />
+            <m_MeshName text="R Corp Rabbit" />
+            <m_StateName text="Default" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="WingsRCorpRabbitMat14" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="Repair canvas" />
+            <m_MeshName text="R Corp Rabbit" />
+            <m_StateName text="Default" />
+          </Element>
+        </m_GroupStates>
+      </Element>
+    </m_ModelInstances>
+  </m_GeometrySet>
+  <m_SplineSet>
+    <m_Splines />
+  </m_SplineSet>
+  <m_CookParams>
+    <m_Values />
+  </m_CookParams>
+  <m_Version>
+    <major>1</major>
+    <minor>0</minor>
+    <build>0</build>
+    <revision>0</revision>
+  </m_Version>
+  <m_ParticleEffects />
+  <m_Geometries />
+  <m_Animations />
+  <m_Materials />
+  <m_ClassName text="Unit" />
+  <m_DataFiles />
+  <m_Name text="WingsRCorpRabbit" />
+  <m_Description text="" />
+  <m_Tags />
+</AssetObjects..AssetInstance>
